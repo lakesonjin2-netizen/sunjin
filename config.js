@@ -7,11 +7,11 @@
 window.AI_OFFICE_CONFIG = {
   // Google Cloud Console > 사용자 인증 정보 > OAuth 클라이언트 ID(웹)
   // 예: "1234567890-abcdefghijklmnop.apps.googleusercontent.com"
-  GOOGLE_CLIENT_ID: "",
+  GOOGLE_CLIENT_ID: "358227763757-4f89ioejqt90h7suos4kfb93sa53maq4.apps.googleusercontent.com",
 
   // Render 에 배포한 relay 주소 (끝에 / 없이)
   // 예: "https://ai-office-relay.onrender.com"
-  RELAY_URL: "",
+  RELAY_URL: "https://ai-office-relay-b36m.onrender.com",
 
   // 폴링 간격 (ms)
   DIRECTIVE_POLL_MS: 25000,
